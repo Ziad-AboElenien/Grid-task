@@ -1,0 +1,108 @@
+@media screen and (max-width: 992px) {
+    .container {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1.8fr 1fr 1fr 1fr 1fr 1.5fr 1fr 1fr 1fr;
+        gap: 0px 0px;
+        grid-auto-flow: row;
+        grid-template-areas:
+            "item2 item2"
+            "item2 item2"
+            "item2 item2"
+            "item1 item1"
+            "item1 item1"
+            "item1 item1"
+            "item1 item1"
+            "item3 item7"
+            "item3 item7"
+            "item3 item7"
+            "item3 item7"
+            "item4 item5"
+            "item4 item5"
+            "item4 item5"
+            "item4 item5"
+            "item9 item6"
+            "item9 item6"
+            "item9 item6"
+            "item8 item6"
+            "item8 item6"
+            "item8 item6"
+            "item8 item6"
+            "item10 item10"
+            "item11 item11"
+            "item11 item11"
+            "item11 item11";
+    }
+
+    .item2 {
+        grid-area: item2;
+        padding-top: 30px;
+    }
+    .item2 .con
+    {
+        width: 90%;
+    }
+    .item1 {
+        grid-area: item1;
+    }
+
+    .item3 {
+        grid-area: item3;
+    }
+
+    .item7 {
+        grid-area: item7;
+    }
+
+    .item4 {
+        grid-area: item4;
+    }
+
+    .item4 .con div.cap
+    {
+        margin-top: 100px;
+    }
+
+    .item5 {
+        grid-area: item5;
+    }
+
+    .item9 {
+        grid-area: item9;
+    }
+
+    .item9 .con
+    {
+        bottom: 0;
+    }
+
+    .item8 {
+        grid-area: item8;
+    }
+
+    .item6 {
+        grid-area: item6;
+    }
+
+    .item10 {
+        grid-area: item10;
+    }
+
+    .item11 {
+        grid-area: item11;
+    }
+
+    .item11 img
+    {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 600)
+{
+    .container{
+        height: 2684px;
+    }
+    
+}
